@@ -1,26 +1,28 @@
 # Status — BPA — Stride
 
-**Updated** 2026-11-16
+**Updated** 2026-11-26
 
 ## Done
 
-- [Draft PR #1](https://github.com/Kabi5647/BPA/pull/1), head `2d4a70fa17a01453a683826d14b238330579badc`, integrates all 94 national Secondary/Postsecondary event paths, 660 official competencies and 46 presentation rubric contexts. Previous account, six-character recovery and isolated Next/Three introduction work remain included.
-- Teaching now uses 50 modules arranged into 274 event lesson placements: definitions, teaching sections, two worked examples, guided problems/solutions, common mistakes, event-specific application and exactly five comprehension questions at the end. Existing Banking lessons, notes, reviewed flags and study-task completion remain available.
-- Original practice grows to 4,622 event-scoped records from 799 authored seed cases plus reused legacy checks. New modules add 235 comprehension items and 141 separate levelled test cases before reuse. Related events share foundations; these are not 4,622 unique exams/questions. Objective examinations remain limited to the 36 eligible events.
-- Practice offers count/time controls and less-seen selection. Stable lesson question IDs and immutable history preserve five distinct responses across retakes. Account changes reset event selection; malformed task metadata cannot crash result rendering.
-- Presentation feedback derives prioritized actions with purpose/success checks, separates human/Q&A evidence and withholds unsupported observations or score claims. Current rubric-page links and older reports remain compatible. No external inference is enabled.
-- The owner requested viewing the landing without making the Site public. The draft adds explicit authenticated `#landing` routing and View landing page links. Signed-out rendering still requires access. Source inspection of deployed version 8 confirms the existing authenticated fallback can render the landing at that permalink; post-login production viewing was not tested in this phase.
-- Complete build, strict TypeScript, 97 Node tests and legacy regressions pass. Real SQL/arithmetic and SQLite archive checks pass. Chrome verified a full C# lesson-to-five-question-results flow and no horizontal overflow at 390px. All 92 source files match remote Git hashes.
-- Live hosting remains version 8, custom audience, one owner, zero external visitors. Saved version 8 source matches local original HEAD; no deployment, migration or audience change occurred.
+- Private Site version 9 deployed successfully. Audience remains custom/owner-only, one owner and zero external visitors. [Site](https://stride-bpa-study-kabilen.kabilenmukundhan.chatgpt.site).
+- [Draft PR #2](https://github.com/Kabi5647/BPA/pull/2), tested runtime source `8774c1d671f84e7f94459b9e55415431c88c3d4f`, contains the integrated previous nine-role work. All 163 canonical files matched remote hashes. [CI run 45925538086](https://github.com/Kabi5647/BPA/actions/runs/45925538086) passed build, TypeScript, legacy regressions, 208 Node tests and 217 content-reference checks.
+- Neutral event defaults preserve explicit choices. Independent real UI tests found and fixed unrelated finance Settings controls, answer loss on refresh, a misleading cross-event resume label and an invalid-event render loop. Source review also fixed stale-save retry rollback.
+- Versioned presentation policy/rubrics, private uploads, separate extraction consent, evidence-limited rules feedback, manual activities and saved progress are integrated. Unsupported judging scores remain null; no external inference is enabled.
+- Official Past Tests offers event/level/year source browsing and saved manual review. Catalog: 756 metadata records, 383 mapped; zero licensed interactive exams or imported official questions/keys.
+- Competition targets keep level and internal practice difficulty separate. Jobs Hub has nine primary career/search resources and honest unavailable states, not invented vacancies.
+- Independent audit passed two new actual browser journeys (125/760 and 355/240), with separate-account logout/relogin persistence, source PDF viewing, synthetic PDF/PPTX upload, consented extraction, feedback and exercises. Additional 450/505/610, invalid, corrupt-file and 320px cases were checked.
+- Hosted D1 migrations 0002/0003/0004 are present. Approved Super Admin and active Lifetime Premium rows are unchanged before/after deployment. Production environment entries are empty, revision 2; no public registration or payments were enabled.
+- Outer ChatGPT owner sign-in reached Stride's private application sign-in form. Native audit reports were saved in the BPA Drive folder; the older five-journey report links to the new independent release audit.
 
 ## Next
 
-1. Review teaching and answers independently; resolve 180 static skill-question gaps. Candidate alignment covers 480 of 660 skills. Foundational paths are not a complete course for every official competency.
-2. Evaluate real presentation/quiz model quality on compatible hardware or an explicitly approved cloud pilot. The requested synthetic-only Cloudflare/$0 option remains disabled; preparation was not external-inference approval.
-3. Complete real-phone/network/accessibility/FPS release checks. Then verify hosted migrations 0002/0003, recovery, archive persistence and entitlements while retaining owner-only access.
+1. Owner must complete application sign-in and required password change privately, then verify the landing through View landing page / `#landing`. Do not request a password in chat. Production upload/R2 write/read/delete is not yet verified.
+2. Obtain historical redistribution/conversion rights and aligned verified keys before enabling official interactive exams. Archive discovery is incomplete.
+3. Validate on-device AI on supported hardware or obtain explicit approval for an external provider. Cloud-option preparation is not activation approval. Expert calibration, audio/video interpretation and real-device/field performance remain unverified.
+4. Agents 11/12 remain queued: user explicitly requested finishing the previous prompt first. Do not report that phase as started or complete. Agent 10's claimed visual system was not found in the inspected integration/workstream trees; inspect further before modifying that area in the new phase.
 
 ## Limits
 
-- Independent subject review, real model inference, authorized historical papers/keys, real-phone/network metrics and hosted migration evidence remain open.
-- Middle Level and state supplements remain outside this catalog. A five-question comprehension result is practice evidence, not certified mastery or an official BPA score.
-- The new lessons, visible landing menu link and coach changes are in the draft, not production version 8.
+- The previous prompt is not fully complete while the remaining acceptance and external blockers are unresolved.
+- Current teaching audit: 94 national S/PS events, 660 official competencies, 46 rubric contexts, 50 modules/274 lesson placements and 831 unique original cases. Candidate mapping covers 480 skills with 180 gaps; no full competency, expert or difficulty certification is claimed.
+- Middle Level/state supplements, full WCAG coverage, real-phone synchronization, p75 LCP/INP/CLS and successful live-model quality/calibration remain outside verified evidence.
